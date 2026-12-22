@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aylık gelirini, kartlarını ve harcamalarını kuruşu kuruşuna takip et.">
+  <title>Bu ay | Kuruş</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/depo.js" defer></script>
+  <script src="js/arayuz.js" defer></script>
+  <script src="js/hareket.js" defer></script>
+  <script src="js/grafik.js" defer></script>
+  <script src="js/gorsel.js" defer></script>
+  <script src="js/rozet.js" defer></script>
+  <script src="js/hizli.js" defer></script>
+  <script src="js/odeme.js" defer></script>
+  <script src="js/alsam.js" defer></script>
+  <script src="js/anasayfa.js" defer></script>
+  <script src="js/kutlama.js" defer></script>
+</head>
+<body data-sayfa="bu-ay">
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a href="index.html" class="marka"><img src="img/logo.svg" alt="Kuruş ana sayfa" width="34" height="34">Kuruş</a>
+      <nav id="menu" class="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" aria-current="page">Bu ay</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="kartlar.html">Kartlar</a></li>
+          <li><a href="harcamalar.html">Harcamalar</a></li>
+          <li><a href="analiz.html">Analiz</a></li>
+          <li><a href="hedefler.html">Hedefler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-sag">
+        <button type="button" class="dugme" id="harcamaDugme" data-ikon="arti" aria-label="Harcama ekle"><span class="uzun">Harcama ekle</span><span class="kisa">Ekle</span></button>
+        <button type="button" class="tema-dugme" id="sesDugme" data-ikon="mikrofon" aria-label="Sesle ya da yazıyla hızlı ekle"></button>
+        <button type="button" class="tema-dugme" id="temaDugme" aria-label="Koyu temaya geç"></button>
+        <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik" class="kap">
+    <section id="karsilama" class="bant karsilama" hidden>
+      <div class="karsilama-yazi">
+        <h1>Paran nereye gidiyor, kuruşu kuruşuna gör.</h1>
+        <p>Aylık gelirini yaz, ödemelerini listele. Her satırda gelirinden ne kaldığını görürsün.</p>
+        <form id="kurulumForm" novalidate>
+          <div class="alan">
+            <label for="ad">Adın</label>
+            <input id="ad" name="ad" type="text" required minlength="2" maxlength="30" autocomplete="given-name">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="gelir">Aylık gelirin</label>
+            <input id="gelir" name="gelir" type="text" required placeholder="Örneğin 45 bin" autocomplete="off">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <button class="dugme" type="submit">Bütçemi kur</button>
+        </form>
+        <p class="ayrac">Önce bir bakmak istersen:</p>
+        <button type="button" class="dugme cizgili" id="ornekDugme">Örnek verilerle dene</button>
+        <p id="ornekMesaj" aria-live="polite"></p>
+      </div>
+      <figure class="fis">
+        <img src="img/logo.svg" alt="Üzerinde K harfi olan altın Kuruş parası" width="120" height="120">
+        <ol aria-label="Örnek ödeme listesi">
+          <li><span>Gelir</span><b>45.000 ₺</b></li>
+          <li><span>Kira <small>20.000 ₺</small></span><b>25.000 ₺</b></li>
+          <li><span>Faturalar <small>5.000 ₺</small></span><b>20.000 ₺</b></li>
+          <li><span>Abonelikler <small>650 ₺</small></span><b>19.350 ₺</b></li>
+          <li class="son"><span>Kalan</span><b>19.350 ₺</b></li>
+        </ol>
+      </figure>
+    </section>
+
+    <div id="ozet" hidden>
+      <section id="kalanPanel" class="bant iki" aria-labelledby="kalanBaslik">
+        <div class="bant-yazi">
+          <h1 id="kalanBaslik" class="kucuk-baslik">Bugün harcayabileceğin</h1>
+          <p id="bugunTutar" class="kalan-tutar"></p>
+          <p id="kalanNot" class="kalan-not"></p>
+          <p class="ay-kalan">Ay sonunda kalan <strong id="kalanTutar"></strong></p>
+          <button type="button" class="panel-dugme" id="kutlamaDugme" data-ikon="hediye">Ay özetimi göster</button>
+        </div>
+        <div id="kalanHalka"></div>
+        <div id="eriyen" class="bant-genis"></div>
+      </section>
+      <div class="mozaik">
+      <section class="alsam" aria-labelledby="alsamBaslik">
+        <div>
+          <h2 id="alsamBaslik">Bunu alsam ne olur?</h2>
+          <form id="alsamForm" novalidate>
+            <div class="alan"><label for="alsamAd">Ne almak istiyorsun?</label><input id="alsamAd" name="ad" type="text" maxlength="40" placeholder="Örneğin kulaklık" autocomplete="off"></div>
+            <div class="yan-yana">
+              <div class="alan"><label for="alsamTutar">Fiyatı</label><input id="alsamTutar" name="tutar" type="text" required placeholder="Örneğin 3 bin" autocomplete="off"></div>
+              <div class="alan"><label for="alsamTaksit">Ödeme</label><select id="alsamTaksit" name="taksit"><option value="1">Tek çekim</option><option value="3">3 taksit</option><option value="6">6 taksit</option><option value="9">9 taksit</option><option value="12">12 taksit</option></select></div>
+            </div>
+            <button type="submit" class="dugme cizgili" id="alsamKaydet" hidden>Aldım, kaydet</button>
+          </form>
+        </div>
+        <div id="alsamSonuc" class="alsam-sonuc" aria-live="polite"></div>
+      </section>
+      <section class="cuzdan-panel" aria-labelledby="cuzdanBaslik">
+        <div class="bolum-bas"><h2 id="cuzdanBaslik">Cüzdanın</h2><a href="kartlar.html">Kartlara git</a></div>
+        <div id="cuzdan"></div>
+      </section>
+      <section class="tam" aria-labelledby="siraBaslik">
+        <div class="bolum-bas"><h2 id="siraBaslik">Sıradaki ödemeler</h2><a href="plan.html">Bütün plan</a></div>
+        <ul id="siradakiler" class="biletler"></ul>
+      </section>
+      <section class="hedef-panel" aria-labelledby="hedefBaslik">
+        <div class="bolum-bas"><h2 id="hedefBaslik">Kumbaraların</h2><a href="hedefler.html">Hedeflere git</a></div>
+        <div id="hedefOzet" class="hedef-mini-izgara"></div>
+      </section>
+      <section class="son-panel kutu" aria-labelledby="sonBaslik">
+        <div class="bolum-bas"><h2 id="sonBaslik">Son hareketler</h2><a href="harcamalar.html">Hepsi</a></div>
+        <ul id="sonlar" class="liste"></ul>
+      </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>Kuruş bir öğrenci projesidir, bankalara bağlanmaz. Yazdıkların yalnızca bu tarayıcıda saklanır.</p>
+      <button type="button" class="metin-dugme" id="verileriSil">Verilerimi sil</button>
+    </div>
+  </footer>
+</body>
+</html>
