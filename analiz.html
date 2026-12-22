@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Harcamalarını diğer aylarla kıyasla.">
+  <title>Analiz | Kuruş</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/depo.js" defer></script>
+  <script src="js/arayuz.js" defer></script>
+  <script src="js/hareket.js" defer></script>
+  <script src="js/grafik.js" defer></script>
+  <script src="js/gorsel.js" defer></script>
+  <script src="js/rozet.js" defer></script>
+  <script src="js/hizli.js" defer></script>
+  <script src="js/analiz.js" defer></script>
+</head>
+<body data-sayfa="analiz">
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a href="index.html" class="marka"><img src="img/logo.svg" alt="Kuruş ana sayfa" width="34" height="34">Kuruş</a>
+      <nav id="menu" class="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Bu ay</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="kartlar.html">Kartlar</a></li>
+          <li><a href="harcamalar.html">Harcamalar</a></li>
+          <li><a href="analiz.html" aria-current="page">Analiz</a></li>
+          <li><a href="hedefler.html">Hedefler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-sag">
+        <button type="button" class="dugme" id="harcamaDugme" data-ikon="arti" aria-label="Harcama ekle"><span class="uzun">Harcama ekle</span><span class="kisa">Ekle</span></button>
+        <button type="button" class="tema-dugme" id="sesDugme" data-ikon="mikrofon" aria-label="Sesle ya da yazıyla hızlı ekle"></button>
+        <button type="button" class="tema-dugme" id="temaDugme" aria-label="Koyu temaya geç"></button>
+        <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik" class="kap">
+    <section class="bant" aria-label="Ayın özeti">
+      <div class="sayfa-bas">
+        <h1>Analiz</h1>
+        <div id="aySec" class="ay-sec"></div>
+      </div>
+      <div>
+        <p class="etiket">Toplam harcama</p>
+        <p id="toplamHarcama" class="kalan-tutar"></p>
+        <p id="toplamNot" class="kalan-not"></p>
+      </div>
+    </section>
+    <p id="analizBos" class="kutu" hidden>Kıyaslanacak harcama yok. Harcama ekledikçe analiz burada oluşur.</p>
+    <div id="analizIcerik">
+      <section aria-label="Tespitler"><ul id="tespitler" class="tespitler"></ul></section>
+      <section class="kutu" aria-labelledby="alanBaslik">
+        <h2 id="alanBaslik">Paran nereye gitti?</h2>
+        <p class="soluk kucuk-yazi">Her kutu, harcamandaki payı kadar yer kaplar.</p>
+        <div id="alanHaritasi" class="alan-haritasi"></div>
+      </section>
+      <div class="iki-kolon">
+        <section class="kutu" aria-labelledby="aylarBaslik">
+          <h2 id="aylarBaslik">Son 6 ay</h2>
+          <p class="soluk kucuk-yazi">Tutarlar ₺. Bir aya tıklayınca o ayı açar.</p>
+          <div id="aylar"></div>
+        </section>
+        <section class="kutu" aria-labelledby="cizgiBaslik">
+          <h2 id="cizgiBaslik">Gün gün biriken harcama</h2>
+          <p id="kiyasNot" class="soluk kucuk-yazi"></p>
+          <div id="cizgi"></div>
+        </section>
+      </div>
+      <section class="kutu" aria-labelledby="katBaslik">
+        <h2 id="katBaslik">Geçen aya göre</h2>
+        <table class="kategori-tablo">
+          <thead><tr><th scope="col">Kategori</th><th scope="col" class="cubuk-hucre"><span class="gizli">Çubuk</span></th><th scope="col"><i class="yeni-ay"></i><span id="katYeni"></span></th><th scope="col" class="eski-hucre"><i class="eski-ay"></i><span id="katEski"></span></th><th scope="col">Fark</th></tr></thead>
+          <tbody id="kategoriler"></tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>Kuruş bir öğrenci projesidir, bankalara bağlanmaz. Yazdıkların yalnızca bu tarayıcıda saklanır.</p>
+      <button type="button" class="metin-dugme" id="verileriSil">Verilerimi sil</button>
+    </div>
+  </footer>
+</body>
+</html>
