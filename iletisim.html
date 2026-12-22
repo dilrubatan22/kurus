@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sık sorulan sorular, proje bilgisi ve mesaj formu.">
+  <title>İletişim | Kuruş</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/depo.js" defer></script>
+  <script src="js/arayuz.js" defer></script>
+  <script src="js/hareket.js" defer></script>
+  <script src="js/grafik.js" defer></script>
+  <script src="js/gorsel.js" defer></script>
+  <script src="js/rozet.js" defer></script>
+  <script src="js/hizli.js" defer></script>
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body data-sayfa="iletisim">
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a href="index.html" class="marka"><img src="img/logo.svg" alt="Kuruş ana sayfa" width="34" height="34">Kuruş</a>
+      <nav id="menu" class="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Bu ay</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="kartlar.html">Kartlar</a></li>
+          <li><a href="harcamalar.html">Harcamalar</a></li>
+          <li><a href="analiz.html">Analiz</a></li>
+          <li><a href="hedefler.html">Hedefler</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-sag">
+        <button type="button" class="dugme" id="harcamaDugme" data-ikon="arti" aria-label="Harcama ekle"><span class="uzun">Harcama ekle</span><span class="kisa">Ekle</span></button>
+        <button type="button" class="tema-dugme" id="sesDugme" data-ikon="mikrofon" aria-label="Sesle ya da yazıyla hızlı ekle"></button>
+        <button type="button" class="tema-dugme" id="temaDugme" aria-label="Koyu temaya geç"></button>
+        <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik" class="kap">
+    <section class="bant" aria-label="Sayfa başlığı">
+      <h1>Soruların ve önerilerin</h1>
+      <p class="kalan-not">Önce sık sorulanlara bak. Cevabını bulamazsan ya da bir önerin varsa formu doldur.</p>
+    </section>
+    <div class="plan-izgara">
+      <div class="iletisim-sol">
+        <section class="kutu" aria-labelledby="soruBaslik">
+          <h2 id="soruBaslik">Sık sorulan sorular</h2>
+          <div class="alan"><label for="soruAra">Sorularda ara</label><input id="soruAra" type="search" placeholder="Örneğin taksit"></div>
+          <p id="soruDurum" class="soluk" aria-live="polite"></p>
+          <button type="button" class="dugme cizgili kucuk" id="soruYenile" hidden>Yeniden dene</button>
+          <div id="sorular" class="sorular"></div>
+        </section>
+        <section id="mesajBolumu" class="kutu" aria-labelledby="mesajlarBaslik" hidden>
+          <h2 id="mesajlarBaslik">Kaydettiğin mesajlar</h2>
+          <ul id="mesajlar" class="liste"></ul>
+        </section>
+        <article class="kutu hakkinda">
+          <h2>Kuruş hakkında</h2>
+          <p>Kuruş, CEN303 Web Mobil Programlama dersinin final projesidir. Aylık gelirini, kartlarını, ödemelerini ve birikimlerini tek yerde görmen için yapıldı.</p>
+          <p>Yalnızca HTML, CSS ve JavaScript ile yazıldı. Hazır bir kütüphane kullanılmadı.</p>
+        </article>
+      </div>
+      <section class="kutu form-kutu" aria-labelledby="mesajBaslik">
+        <h2 id="mesajBaslik">Mesaj yaz</h2>
+        <form id="mesajForm" novalidate>
+          <p id="mesajBasari" class="basari" role="status" hidden></p>
+          <div class="alan">
+            <label for="mesajAd">Adın</label>
+            <input id="mesajAd" name="ad" type="text" required minlength="2" maxlength="40" autocomplete="name">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="eposta">E-posta adresin</label>
+            <input id="eposta" name="eposta" type="email" required maxlength="80" placeholder="ad@ornek.com" autocomplete="email">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="konu">Konu</label>
+            <select id="konu" name="konu" required><option value="">Seç</option><option>Soru</option><option>Öneri</option><option>Hata bildirimi</option><option>Diğer</option></select>
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="mesaj">Mesajın</label>
+            <textarea id="mesaj" name="mesaj" required minlength="10" maxlength="500"></textarea>
+            <small><span id="mesajSayac"></span></small>
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <button class="dugme genis" type="submit">Mesajı kaydet</button>
+        </form>
+        <p class="soluk kucuk-yazi form-not">Sitenin sunucusu olmadığı için mesajın bir yere gönderilmez, yalnızca bu tarayıcıda saklanır.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>Kuruş bir öğrenci projesidir, bankalara bağlanmaz. Yazdıkların yalnızca bu tarayıcıda saklanır.</p>
+      <button type="button" class="metin-dugme" id="verileriSil">Verilerimi sil</button>
+    </div>
+  </footer>
+</body>
+</html>

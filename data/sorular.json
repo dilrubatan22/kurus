@@ -1,0 +1,9 @@
+[
+  { "simge": "kalkan", "renk": "ulasim", "soru": "Banka hesabıma bağlanıyor mu?", "cevap": "Hayır. Kuruş bankalara bağlanmaz; kart numarası, şifre ya da CVV istemez. Kartlarını sen adlandırır, bakiyeyi ve borcu sen yazarsın." },
+  { "simge": "borc", "renk": "eglence", "soru": "Kart borcu ödeyince gerçekten para gider mi?", "cevap": "Hayır, bu bir takip kaydıdır. Gerçek ödemeyi bankandan yaparsın, sonra burada işaretlersin; hesabının bakiyesi ve kartının borcu ona göre güncellenir." },
+  { "simge": "cuzdan", "renk": "market", "soru": "Verilerim nerede duruyor?", "cevap": "Yalnızca kullandığın tarayıcıda. Başka bir cihazda ya da tarayıcıda görünmez. Tarayıcı verilerini temizlersen kayıtların da silinir." },
+  { "simge": "fatura", "renk": "yemek", "soru": "Kartla harcadım, borcu öderken neden bir daha düşmüyor?", "cevap": "Kartla yaptığın harcama, harcadığın gün gelirinden düşer. Borcu ödemek aynı parayı ikinci kez harcamak olmadığı için bütçen değişmez." },
+  { "simge": "takvim", "renk": "abonelik", "soru": "Taksitli alışveriş nasıl hesaplanıyor?", "cevap": "Kartının borcu hemen toplam tutar kadar artar. Bütçenden ise her ay yalnızca o ayın taksiti düşer." },
+  { "simge": "para", "renk": "fatura", "soru": "Bugün harcayabileceğim tutar nasıl bulunuyor?", "cevap": "Ay sonunda kalacak paradan hedeflerinin payı ayrılır, gerisi ayın kalan günlerine bölünür ve bugün harcadığın düşülür." },
+  { "simge": "mikrofon", "renk": "saglik", "soru": "Sesle ekleme çalışmıyor, ne yapmalıyım?", "cevap": "Tarayıcının mikrofon iznini ve internet bağlantını kontrol et. Tarayıcın desteklemiyorsa aynı cümleyi kutuya yazabilirsin, örneğin markete 250 lira verdim." }
+]
