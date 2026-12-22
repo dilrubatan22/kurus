@@ -1,0 +1,2288 @@
+{
+ "ad": "Örnek kullanıcı",
+ "gelirler": [
+  {
+   "ayOnce": 5,
+   "tutar": 5200000
+  },
+  {
+   "ayOnce": 2,
+   "tutar": 5500000
+  }
+ ],
+ "hesaplar": [
+  {
+   "id": "b1",
+   "tur": "banka",
+   "ad": "Maaş hesabı",
+   "son4": "4821",
+   "renk": "mor",
+   "bakiye": 2435075
+  },
+  {
+   "id": "b2",
+   "tur": "banka",
+   "ad": "Kenardaki para",
+   "son4": "0093",
+   "renk": "yesil",
+   "bakiye": 1200000
+  },
+  {
+   "id": "k1",
+   "tur": "kredi",
+   "ad": "Günlük kart",
+   "son4": "7310",
+   "renk": "lacivert",
+   "borc": 1184560,
+   "devir": 0,
+   "limit": 6000000,
+   "sonOdeme": 27
+  },
+  {
+   "id": "k2",
+   "tur": "kredi",
+   "ad": "Taksit kartı",
+   "son4": "5526",
+   "renk": "bordo",
+   "borc": 1130000,
+   "devir": 320000,
+   "limit": 12000000,
+   "sonOdeme": 5
+  }
+ ],
+ "planlar": [
+  {
+   "id": "p1",
+   "ad": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "gun": 1,
+   "ayOnce": 5,
+   "hesapId": "b1"
+  },
+  {
+   "id": "p2",
+   "ad": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "gun": 5,
+   "ayOnce": 5,
+   "hesapId": "b1"
+  },
+  {
+   "id": "p3",
+   "ad": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 118000,
+   "gun": 8,
+   "ayOnce": 5,
+   "hesapId": "b1"
+  },
+  {
+   "id": "p4",
+   "ad": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 94000,
+   "gun": 12,
+   "ayOnce": 5,
+   "hesapId": "b1"
+  },
+  {
+   "id": "p5",
+   "ad": "Su",
+   "kategori": "fatura",
+   "tutar": 36500,
+   "gun": 15,
+   "ayOnce": 5,
+   "hesapId": "b1"
+  },
+  {
+   "id": "p6",
+   "ad": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "gun": 28,
+   "ayOnce": 5,
+   "hesapId": "k1"
+  },
+  {
+   "id": "p7",
+   "ad": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "gun": 25,
+   "ayOnce": 5,
+   "hesapId": "k1"
+  },
+  {
+   "id": "p8",
+   "ad": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "gun": 10,
+   "ayOnce": 5,
+   "hesapId": "k1"
+  },
+  {
+   "id": "p9",
+   "ad": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "gun": 14,
+   "ayOnce": 5,
+   "hesapId": "k1"
+  },
+  {
+   "id": "p10",
+   "ad": "Spor salonu",
+   "kategori": "abonelik",
+   "tutar": 125000,
+   "gun": 26,
+   "ayOnce": 2,
+   "hesapId": "k1"
+  }
+ ],
+ "islemler": [
+  {
+   "ayOnce": 5,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5200000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 18092,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 99252,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 39418,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 66164,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 123108,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 44509,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 51602,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 130354,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 61405,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 16000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 5,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 5,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 5,
+   "gun": 22,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 16000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 5,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Eczane",
+   "kategori": "saglik",
+   "tutar": 89000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Kazak",
+   "kategori": "giyim",
+   "tutar": 245000,
+   "hesapId": "k2"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Tiyatro",
+   "kategori": "eglence",
+   "tutar": 75000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Kitap",
+   "kategori": "egitim",
+   "tutar": 59000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 876000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 5,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 5,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5200000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 24035,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 95570,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 35765,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 81332,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 108275,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 75546,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 92119,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 137001,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 117205,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 4,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 4,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 22,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Taksi",
+   "kategori": "ulasim",
+   "tutar": 21000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Eczane",
+   "kategori": "saglik",
+   "tutar": 28000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 7,
+   "tur": "harcama",
+   "aciklama": "Konser bileti",
+   "kategori": "eglence",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Online kurs",
+   "kategori": "egitim",
+   "tutar": 26000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Kuaför",
+   "kategori": "kisisel",
+   "tutar": 45000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 912000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 4,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 4,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5200000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 31057,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 93644,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 32983,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 82858,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 63704,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 57592,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 44149,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 79779,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 138466,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 3,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 4,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 7,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 16000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 3,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 32000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 3,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 3,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 3,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 6,
+   "tur": "harcama",
+   "aciklama": "Vitamin",
+   "kategori": "saglik",
+   "tutar": 46000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Ayakkabı",
+   "kategori": "giyim",
+   "tutar": 189000,
+   "hesapId": "k2"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Sinema",
+   "kategori": "eglence",
+   "tutar": 75000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Online kurs",
+   "kategori": "egitim",
+   "tutar": 41000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 890000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 3,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 3,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5500000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 62026,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 97480,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 34838,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Spor salonu",
+   "kategori": "abonelik",
+   "tutar": 125000,
+   "hesapId": "k1",
+   "planId": "p10"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 118319,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 119495,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 97935,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 58294,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 96802,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 87168,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 41000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 41000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 23,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 2,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Taksi",
+   "kategori": "ulasim",
+   "tutar": 34000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Diş kontrolü",
+   "kategori": "saglik",
+   "tutar": 89000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Sinema",
+   "kategori": "eglence",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Kitap",
+   "kategori": "egitim",
+   "tutar": 59000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Kuaför",
+   "kategori": "kisisel",
+   "tutar": 45000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 940000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 2,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5500000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 98099,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 84717,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 34032,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Spor salonu",
+   "kategori": "abonelik",
+   "tutar": 125000,
+   "hesapId": "k1",
+   "planId": "p10"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 53900,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 54993,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 95106,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 93129,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 111035,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Market",
+   "kategori": "market",
+   "tutar": 95813,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 6,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 41000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 7,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 22,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 16000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 1,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 25000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Diş kontrolü",
+   "kategori": "saglik",
+   "tutar": 28000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 17,
+   "tur": "harcama",
+   "aciklama": "Ayakkabı",
+   "kategori": "giyim",
+   "tutar": 129000,
+   "hesapId": "k2"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Tiyatro",
+   "kategori": "eglence",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Kitap",
+   "kategori": "egitim",
+   "tutar": 26000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 1024000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 1,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 1,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 1,
+   "tur": "gelir",
+   "maas": true,
+   "aciklama": "Aylık gelir",
+   "tutar": 5500000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 1,
+   "tur": "harcama",
+   "aciklama": "Kira",
+   "kategori": "ev",
+   "tutar": 2000000,
+   "hesapId": "b1",
+   "planId": "p1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 5,
+   "tur": "harcama",
+   "aciklama": "Aidat",
+   "kategori": "ev",
+   "tutar": 95000,
+   "hesapId": "b1",
+   "planId": "p2"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Doğal gaz",
+   "kategori": "fatura",
+   "tutar": 138576,
+   "hesapId": "b1",
+   "planId": "p3"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 12,
+   "tur": "harcama",
+   "aciklama": "Elektrik",
+   "kategori": "fatura",
+   "tutar": 103115,
+   "hesapId": "b1",
+   "planId": "p4"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Su",
+   "kategori": "fatura",
+   "tutar": 36739,
+   "hesapId": "b1",
+   "planId": "p5"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "İnternet",
+   "kategori": "fatura",
+   "tutar": 64900,
+   "hesapId": "k1",
+   "planId": "p6"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 25,
+   "tur": "harcama",
+   "aciklama": "Telefon",
+   "kategori": "fatura",
+   "tutar": 42000,
+   "hesapId": "k1",
+   "planId": "p7"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Dizi ve film",
+   "kategori": "abonelik",
+   "tutar": 22999,
+   "hesapId": "k1",
+   "planId": "p8"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 14,
+   "tur": "harcama",
+   "aciklama": "Müzik",
+   "kategori": "abonelik",
+   "tutar": 9999,
+   "hesapId": "k1",
+   "planId": "p9"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 26,
+   "tur": "harcama",
+   "aciklama": "Spor salonu",
+   "kategori": "abonelik",
+   "tutar": 125000,
+   "hesapId": "k1",
+   "planId": "p10"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 3,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 134659,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 100748,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 13,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 91668,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Haftalık market",
+   "kategori": "market",
+   "tutar": 119547,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Pazar alışverişi",
+   "kategori": "market",
+   "tutar": 130662,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Manav",
+   "kategori": "market",
+   "tutar": 118239,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 4,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 24000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 6,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 0,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 41000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 10,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 15,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 18500,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 0,
+   "gun": 18,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 0,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Simit ve çay",
+   "kategori": "yemek",
+   "tutar": 9500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 21,
+   "tur": "harcama",
+   "aciklama": "Dürüm",
+   "kategori": "yemek",
+   "tutar": 13500,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 24,
+   "tur": "harcama",
+   "aciklama": "Öğle yemeği",
+   "kategori": "yemek",
+   "tutar": 12000,
+   "hesapId": ""
+  },
+  {
+   "ayOnce": 0,
+   "gun": 27,
+   "tur": "harcama",
+   "aciklama": "Dışarıda yemek",
+   "kategori": "yemek",
+   "tutar": 32000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 28,
+   "tur": "harcama",
+   "aciklama": "Kahve",
+   "kategori": "yemek",
+   "tutar": 16000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 2,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 11,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 40000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 20,
+   "tur": "harcama",
+   "aciklama": "Ulaşım kartı dolumu",
+   "kategori": "ulasim",
+   "tutar": 30000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 16,
+   "tur": "harcama",
+   "aciklama": "Taksi",
+   "kategori": "ulasim",
+   "tutar": 21000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Diş kontrolü",
+   "kategori": "saglik",
+   "tutar": 89000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Tiyatro",
+   "kategori": "eglence",
+   "tutar": 48000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 8,
+   "tur": "harcama",
+   "aciklama": "Online kurs",
+   "kategori": "egitim",
+   "tutar": 26000,
+   "hesapId": "k1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 9,
+   "tur": "harcama",
+   "aciklama": "Kuaför",
+   "kategori": "kisisel",
+   "tutar": 60000,
+   "hesapId": "b1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 4,
+   "tur": "borc",
+   "aciklama": "Günlük kart borç ödemesi",
+   "tutar": 985000,
+   "hesapId": "b1",
+   "kartId": "k1",
+   "devirPayi": 0
+  },
+  {
+   "ayOnce": 0,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Yaz tatili",
+   "tutar": 250000,
+   "hesapId": "b1",
+   "hedefId": "h1"
+  },
+  {
+   "ayOnce": 0,
+   "gun": 6,
+   "tur": "birikim",
+   "aciklama": "Acil durum parası",
+   "tutar": 150000,
+   "hesapId": "b1",
+   "hedefId": "h2"
+  },
+  {
+   "ayOnce": 2,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 1,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  },
+  {
+   "ayOnce": 1,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 2,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  },
+  {
+   "ayOnce": 0,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 3,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  },
+  {
+   "ayOnce": -1,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 4,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  },
+  {
+   "ayOnce": -2,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 5,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  },
+  {
+   "ayOnce": -3,
+   "gun": 19,
+   "tur": "harcama",
+   "aciklama": "Kulaklık",
+   "kategori": "diger",
+   "tutar": 120000,
+   "hesapId": "k2",
+   "taksit": {
+    "no": 6,
+    "sayi": 6,
+    "grup": "t1"
+   }
+  }
+ ],
+ "hedefler": [
+  {
+   "id": "h1",
+   "ad": "Yaz tatili",
+   "tutar": 4500000,
+   "biriken": 2150000,
+   "aySonra": 7
+  },
+  {
+   "id": "h2",
+   "ad": "Acil durum parası",
+   "tutar": 6000000,
+   "biriken": 1700000,
+   "aySonra": 20
+  },
+  {
+   "id": "h3",
+   "ad": "Yeni telefon",
+   "tutar": 3200000,
+   "biriken": 600000,
+   "aySonra": 10
+  }
+ ]
+}
