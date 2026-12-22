@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Birikim hedefleri koy, ayda ne kadar ayırman gerektiğini gör.">
+  <title>Hedefler | Kuruş</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/depo.js" defer></script>
+  <script src="js/arayuz.js" defer></script>
+  <script src="js/hareket.js" defer></script>
+  <script src="js/grafik.js" defer></script>
+  <script src="js/gorsel.js" defer></script>
+  <script src="js/rozet.js" defer></script>
+  <script src="js/hizli.js" defer></script>
+  <script src="js/hedefler.js" defer></script>
+</head>
+<body data-sayfa="hedefler">
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a href="index.html" class="marka"><img src="img/logo.svg" alt="Kuruş ana sayfa" width="34" height="34">Kuruş</a>
+      <nav id="menu" class="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Bu ay</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="kartlar.html">Kartlar</a></li>
+          <li><a href="harcamalar.html">Harcamalar</a></li>
+          <li><a href="analiz.html">Analiz</a></li>
+          <li><a href="hedefler.html" aria-current="page">Hedefler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-sag">
+        <button type="button" class="dugme" id="harcamaDugme" data-ikon="arti" aria-label="Harcama ekle"><span class="uzun">Harcama ekle</span><span class="kisa">Ekle</span></button>
+        <button type="button" class="tema-dugme" id="sesDugme" data-ikon="mikrofon" aria-label="Sesle ya da yazıyla hızlı ekle"></button>
+        <button type="button" class="tema-dugme" id="temaDugme" aria-label="Koyu temaya geç"></button>
+        <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik" class="kap">
+    <section class="bant iki" aria-label="Toplam birikim">
+      <div class="bant-yazi">
+        <h1>Birikim hedeflerin</h1>
+        <p id="hedefToplam" class="kalan-tutar"></p>
+        <p id="hedefOzet" class="kalan-not"></p>
+      </div>
+      <div id="buyukKumbara"></div>
+    </section>
+    <section id="hedefler" class="hedef-izgara" aria-label="Hedefler"></section>
+    <div class="plan-izgara">
+    <section class="rozet-bolum" aria-labelledby="rozetBaslik">
+      <div class="bolum-bas"><h2 id="rozetBaslik">Rozetlerin</h2><strong id="rozetSayisi"></strong></div>
+      <ul id="rozetler" class="rozetler"></ul>
+    </section>
+      <section class="kutu form-kutu" aria-labelledby="hedefEkleBaslik">
+        <h2 id="hedefEkleBaslik">Yeni hedef</h2>
+        <form id="hedefForm" novalidate>
+          <div class="alan">
+            <label for="hedefAd">Ne için?</label>
+            <input id="hedefAd" name="ad" type="text" required minlength="2" maxlength="40" placeholder="Örneğin bilgisayar" autocomplete="off">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="hedefTutar">Ne kadar gerekiyor?</label>
+            <input id="hedefTutar" name="tutar" type="text" required placeholder="Örneğin 30 bin" autocomplete="off">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="hedefBiriken">Şimdiye kadar biriken</label>
+            <input id="hedefBiriken" name="biriken" type="text" value="0" required autocomplete="off">
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <div class="alan">
+            <label for="hedefTarih">Ne zamana kadar?</label>
+            <select id="hedefTarih" name="tarih"></select>
+            <p class="hata" aria-live="polite"></p>
+          </div>
+          <button class="dugme genis" type="submit">Hedefi ekle</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>Kuruş bir öğrenci projesidir, bankalara bağlanmaz. Yazdıkların yalnızca bu tarayıcıda saklanır.</p>
+      <button type="button" class="metin-dugme" id="verileriSil">Verilerimi sil</button>
+    </div>
+  </footer>
+</body>
+</html>
