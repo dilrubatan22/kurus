@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bütün harcamalarını ara ve filtrele.">
+  <title>Harcamalar | Kuruş</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/depo.js" defer></script>
+  <script src="js/arayuz.js" defer></script>
+  <script src="js/hareket.js" defer></script>
+  <script src="js/grafik.js" defer></script>
+  <script src="js/gorsel.js" defer></script>
+  <script src="js/rozet.js" defer></script>
+  <script src="js/hizli.js" defer></script>
+  <script src="js/harcamalar.js" defer></script>
+</head>
+<body data-sayfa="harcamalar">
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a href="index.html" class="marka"><img src="img/logo.svg" alt="Kuruş ana sayfa" width="34" height="34">Kuruş</a>
+      <nav id="menu" class="menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Bu ay</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="kartlar.html">Kartlar</a></li>
+          <li><a href="harcamalar.html" aria-current="page">Harcamalar</a></li>
+          <li><a href="analiz.html">Analiz</a></li>
+          <li><a href="hedefler.html">Hedefler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="ust-sag">
+        <button type="button" class="dugme" id="harcamaDugme" data-ikon="arti" aria-label="Harcama ekle"><span class="uzun">Harcama ekle</span><span class="kisa">Ekle</span></button>
+        <button type="button" class="tema-dugme" id="sesDugme" data-ikon="mikrofon" aria-label="Sesle ya da yazıyla hızlı ekle"></button>
+        <button type="button" class="tema-dugme" id="temaDugme" aria-label="Koyu temaya geç"></button>
+        <button type="button" class="menu-dugme" id="menuDugme" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik" class="kap">
+    <section class="bant" aria-label="Ayın günleri">
+      <div class="sayfa-bas">
+        <h1>Harcamalar</h1>
+        <div id="aySec" class="ay-sec"></div>
+      </div>
+      <div>
+        <p class="etiket">Günlük harcamaların, düzenli ödemeler hariç</p>
+        <p id="gunlukToplam" class="kalan-tutar orta-boy"></p>
+      </div>
+      <div id="gunCubuklari"></div>
+    </section>
+    <section class="filtreler" aria-label="Filtreler">
+      <div class="alan"><label for="ara">Ara</label><input id="ara" type="search" placeholder="Örneğin kahve"></div>
+      <div class="alan"><label for="turFiltre">Kategori</label><select id="turFiltre"></select></div>
+      <div class="alan"><label for="hesapFiltre">Kart</label><select id="hesapFiltre"></select></div>
+    </section>
+    <p id="sonuc" class="sonuc" aria-live="polite"></p>
+    <div id="liste" class="gunler"></div>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <p>Kuruş bir öğrenci projesidir, bankalara bağlanmaz. Yazdıkların yalnızca bu tarayıcıda saklanır.</p>
+      <button type="button" class="metin-dugme" id="verileriSil">Verilerimi sil</button>
+    </div>
+  </footer>
+</body>
+</html>
